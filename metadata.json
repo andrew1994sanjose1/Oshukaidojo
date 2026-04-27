@@ -1,0 +1,8 @@
+{
+  "name": "Oshukai Karate Management",
+  "description": "Professional school management platform with trials enrollment, member dashboards, and staff administrative portals.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
